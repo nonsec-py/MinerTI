@@ -2,8 +2,6 @@
 
 **OSINT Persona Mining Console** - A Python workbench that generates realistic **synthetic personas** for OSINT research, dataset building and investigation training. It features a secure boot animation and a boxed command-line menu.
 
-> **Important**: Every persona is randomly generated synthetic data. No real person, address, phone number or ID corresponds to the mined values. The tool is designed for research, education and controlled testing environments only. It does not collect or store real personal information.
-
 **Read this guide in Spanish**: [README.es.md](README.es.md)
 
 ---
