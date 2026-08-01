@@ -2,9 +2,7 @@
 
 **Consola de Minería de Personas OSINT** - Un workbench en Python que genera **personas sintéticas** realistas para investigación OSINT, construcción de datasets y entrenamiento de investigación. Incluye una animación de arranque segura y un menú de consola en cajas.
 
-> **Importante**: Cada persona es dato sintético generado aleatoriamente. Ninguna persona, dirección, teléfono o ID real corresponde a los valores generados. La herramienta está diseñada solo para investigación, educación y entornos de prueba controlados. No recopila ni almacena información personal real.
-
-**Lee esta guía en inglés**: [README.md](README.md)
+**Read this guide in english**: [README.md](README.md)
 
 ---
 
