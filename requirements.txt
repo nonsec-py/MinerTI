@@ -1,0 +1,18 @@
+# OSINT Persona Research Console - Dependencies
+# Install:  pip install -r requirements.txt
+
+# Encryption (Fernet/PBKDF2)
+cryptography>=43.0
+
+# Machine Learning
+numpy>=2.1
+pandas>=2.2
+scikit-learn>=1.5
+joblib>=1.4
+
+# Export
+openpyxl>=3.1      # Excel (.xlsx)
+fpdf2>=2.8         # PDF
+
+# Optional config (environment variables)
+python-dotenv>=1.0

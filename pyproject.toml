@@ -1,0 +1,19 @@
+[project]
+name = "minerti"
+version = "4.0.0"
+description = "MinerTI: OSINT research workbench for synthetic persona generation and investigation training"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+src = ["."]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "RUF", "BLE"]
+# DTZ001/DTZ005: naive datetimes are intentional (console presentation).
+# RUF012: collections flagged as ClassVar-friendly are module constants.
+ignore = ["DTZ001", "DTZ005", "RUF012"]
+
+[tool.ruff.lint.per-file-ignores]
+"modules/__init__.py" = ["F401"]  # re-exports intencionales

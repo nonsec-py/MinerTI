@@ -1,0 +1,22 @@
+# Entorno virtual
+.venv/
+
+# Archivos generados
+data/state.json
+data/models/
+data/logs/
+exports/
+__pycache__/
+*.pyc
+.ruff_cache/
+
+# Cifrado
+data/*.bin
+*.encrypted
+data/.enc_key
+
+# Datos de ejecución
+data/*.json
+
+# Entorno
+.env
